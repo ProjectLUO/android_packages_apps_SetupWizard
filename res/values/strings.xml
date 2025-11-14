@@ -82,4 +82,14 @@
     <string name="theme_summary">Dark theme uses a black background to help keep battery alive longer on some screens</string>
     <string name="dark">Dark</string>
     <string name="light">Light</string>
+
+    <!-- Device validation page -->
+    <string name="device_validation_title">Device Verification</string>
+    <string name="device_validation_description">Verifying your device authenticity. This ensures your device is authorized for use.</string>
+    <string name="validation_waiting">Waiting for validation\u2026</string>
+    <string name="validation_in_progress">Validating your device\u2026</string>
+    <string name="validation_success">Validation successful!</string>
+    <string name="validation_failed">Device validation failed</string>
+    <string name="validation_error">An error occurred during validation</string>
+    <string name="validation_permission_denied">Permission denied for device information access</string>
 </resources>
